@@ -1,0 +1,20 @@
+{
+  "phone": "+48502761197",
+  "phone_display": "502 761 197",
+  "email": "",
+  "address_street": "ul. Franciszka Stefczyka 5a",
+  "address_city": "84-200 Wejherowo",
+  "google_maps_link": "https://www.google.com/maps/dir/?api=1&destination=Strefa+Relaksu+Hanna+Bemke+Wejherowo",
+  "booksy_link": "https://booksy.com/pl-pl/136575_strefa-relaksu-hanna-bemke_salon-kosmetyczny_22001_wejherowo",
+  "facebook_link": "https://www.facebook.com/profile.php?id=100063802683166",
+  "google_maps_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2307.5!2d18.2354!3d54.6056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fd0bb0d3e5b5b5%3A0x8e2f0a0b0c0d0e0f!2sStrefa%20Relaksu%20-%20Hanna%20Bemke!5e0!3m2!1spl!2spl!4v1234567890",
+  "hours": [
+    { "day": "Poniedziałek", "time": "09:00 - 20:00", "open": true },
+    { "day": "Wtorek", "time": "09:00 - 20:00", "open": true },
+    { "day": "Środa", "time": "09:00 - 20:00", "open": true },
+    { "day": "Czwartek", "time": "09:00 - 20:00", "open": true },
+    { "day": "Piątek", "time": "09:00 - 20:00", "open": true },
+    { "day": "Sobota", "time": "Zamknięte", "open": false },
+    { "day": "Niedziela", "time": "Zamknięte", "open": false }
+  ]
+}

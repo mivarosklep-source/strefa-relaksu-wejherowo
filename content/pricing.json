@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "title": "Kosmetologia",
+      "emoji": "💆‍♀️",
+      "color": "from-pink-500 to-rose-500",
+      "items": [
+        { "name": "Zabieg relaksująco-regenerujący", "price": "150 zł", "duration": "1h 30min" },
+        { "name": "Oczyszczanie wodorowe z odżywieniem", "price": "180 zł", "duration": "1h 15min" },
+        { "name": "Kobido - japoński lifting twarzy", "price": "200 zł", "duration": "1h 30min" },
+        { "name": "DermaCollAGE ARKANA", "price": "200 zł", "duration": "1h 15min" },
+        { "name": "NEURO GABA ARKANA", "price": "200 zł", "duration": "1h 30min" },
+        { "name": "Woman Definition ARKANA", "price": "200-250 zł", "duration": "1h 30-40min" },
+        { "name": "Neuro Sensi Therapy", "price": "110 zł", "duration": "1h" },
+        { "name": "Advanced Therapy Arkana", "price": "600 zł", "duration": "2h" },
+        { "name": "Eye Complex Care", "price": "70 zł", "duration": "45min" },
+        { "name": "Peeling AZAC-peel", "price": "200 zł", "duration": "1h" },
+        { "name": "Mezoterapia mikroigłowa", "price": "200 zł", "duration": "1h 30min" },
+        { "name": "Oczyszczanie manualne", "price": "150 zł", "duration": "1h 30min" }
+      ]
+    },
+    {
+      "title": "Fryzjerstwo",
+      "emoji": "✂️",
+      "color": "from-violet-500 to-purple-500",
+      "items": [
+        { "name": "Strzyżenie damskie (krótkie)", "price": "70 zł", "duration": "40min" },
+        { "name": "Strzyżenie damskie (półdługie)", "price": "80 zł", "duration": "45min" },
+        { "name": "Strzyżenie damskie (długie)", "price": "100 zł", "duration": "1h" },
+        { "name": "Strzyżenie męskie", "price": "50 zł", "duration": "30min" },
+        { "name": "Strzyżenie dziecięce", "price": "40 zł", "duration": "30min" },
+        { "name": "Farbowanie odrostu", "price": "140-160 zł", "duration": "1h 45min" },
+        { "name": "Farbowanie odrostu + maska", "price": "190-230 zł", "duration": "2h" },
+        { "name": "Farbowanie jednotonowe", "price": "160-230 zł", "duration": "1h 45min-2h" },
+        { "name": "Toner", "price": "130-150 zł", "duration": "1h" },
+        { "name": "Pasemka", "price": "od 190 zł", "duration": "2h" },
+        { "name": "Rozjaśnianie Airtouch + toner", "price": "od 600 zł", "duration": "5h" },
+        { "name": "Czesanie okolicznościowe", "price": "od 120 zł", "duration": "1h 30min" },
+        { "name": "Podcięcie (końcówki)", "price": "od 50 zł", "duration": "30min" },
+        { "name": "Zabieg odbudowy z ultradźwiękami", "price": "100 zł", "duration": "1h" }
+      ]
+    },
+    {
+      "title": "Makijaż permanentny",
+      "emoji": "✨",
+      "color": "from-amber-500 to-orange-500",
+      "items": [
+        { "name": "Brwi (pudrowe / ombre / insta brow)", "price": "700 zł", "duration": "2h" },
+        { "name": "Kreska soft liner", "price": "500 zł", "duration": "1h 30min" },
+        { "name": "Kreska eyeliner", "price": "700 zł", "duration": "2h" },
+        { "name": "Kreska cieniowana", "price": "700 zł", "duration": "2h" },
+        { "name": "Odświeżenie do 2 lat", "price": "400 zł", "duration": "1h 30min" },
+        { "name": "Odświeżenie po 2 latach", "price": "500 zł", "duration": "1h 30min" }
+      ]
+    },
+    {
+      "title": "Manicure i pedicure",
+      "emoji": "💅",
+      "color": "from-rose-500 to-pink-500",
+      "items": [
+        { "name": "Manicure klasyczny", "price": "35 zł" },
+        { "name": "Manicure hybrydowy", "price": "55 zł" },
+        { "name": "Manicure hybrydowy frezarkowy", "price": "60 zł" },
+        { "name": "Wzmocnienie naturalne + kolor (żel)", "price": "65 zł" },
+        { "name": "Przedłużenie paznokci + kolor (żel)", "price": "85 zł" },
+        { "name": "Uzupełnienie żelu + kolor", "price": "70 zł" },
+        { "name": "Pedicure klasyczny z malowaniem", "price": "65 zł" },
+        { "name": "Pedicure hybrydowy", "price": "85 zł" },
+        { "name": "Malowanie stóp hybryda", "price": "50 zł" }
+      ]
+    },
+    {
+      "title": "Stylizacja rzęs i brwi",
+      "emoji": "👁️",
+      "color": "from-teal-500 to-emerald-500",
+      "items": [
+        { "name": "Przedłużanie rzęs 1:1", "price": "145 zł", "note": "Uzupełnienie 90 zł" },
+        { "name": "Rzęsy 2-8D", "price": "160 zł", "note": "Uzupełnienie 100 zł" },
+        { "name": "Rzęsy Hollywood effect", "price": "180 zł", "note": "Uzupełnienie 110-120 zł" },
+        { "name": "Lifting + botox + laminacja", "price": "110 zł" },
+        { "name": "Henna pudrowa brwi", "price": "35 zł" },
+        { "name": "Henna brwi z regulacją", "price": "25 zł" },
+        { "name": "Henna brwi i rzęs z regulacją", "price": "35 zł" }
+      ]
+    },
+    {
+      "title": "Makijaż i depilacja",
+      "emoji": "🌸",
+      "color": "from-fuchsia-500 to-purple-500",
+      "items": [
+        { "name": "Makijaż okolicznościowy", "price": "70 zł" },
+        { "name": "Makijaż ślubny", "price": "90 zł" },
+        { "name": "Kępki (dodatkowo)", "price": "20 zł" },
+        { "name": "Depilacja woskiem - całe nogi", "price": "60 zł" },
+        { "name": "Depilacja woskiem - bikini", "price": "20-40 zł" },
+        { "name": "Depilacja woskiem - twarz", "price": "10-20 zł" }
+      ]
+    }
+  ]
+}

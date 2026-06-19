@@ -1,0 +1,40 @@
+{
+  "members": [
+    {
+      "name": "Hanna Bemke",
+      "role": "Właścicielka · Kosmetolog",
+      "description": "Doświadczona kosmetolog i właścicielka salonu. Specjalizuje się w makijażu permanentnym, zabiegach pielęgnacyjnych i kosmetologii estetycznej. Doradzi i poświęci odpowiednią ilość czasu każdej klientce.",
+      "specialties": ["Kosmetologia", "Makijaż permanentny", "Zabiegi pielęgnacyjne"],
+      "instagram": "hannabemke",
+      "initial": "HB",
+      "color": "from-pink-500 to-rose-600"
+    },
+    {
+      "name": "Julia",
+      "role": "Fryzjerka · Stylistka",
+      "description": "Utalentowana fryzjerka, ceniona za profesjonalizm i artystyczne podejście do koloryzacji i strzyżenia. Klientki polecają jej usługi z entuzjazmem.",
+      "specialties": ["Strzyżenie", "Koloryzacja", "Henna brwi", "Stylizacja"],
+      "instagram": "laktionova_julia_hairstil",
+      "initial": "J",
+      "color": "from-violet-500 to-purple-600"
+    },
+    {
+      "name": "Ludmiła",
+      "role": "Stylistka paznokci",
+      "description": "Specjalistka od manicure i pedicure. Pozytywna osoba, która dba o każdy detal. Klientki niezmiennie wracają po więcej.",
+      "specialties": ["Manicure hybrydowy", "Pedicure", "Żel", "Zdobienia"],
+      "instagram": "rudababa.nails",
+      "initial": "L",
+      "color": "from-amber-500 to-orange-600"
+    },
+    {
+      "name": "Kamila",
+      "role": "Stylistka paznokci",
+      "description": "Członkini zespołu Strefa Relaksu, dbająca o piękno paznokci klientek salonu. Profesjonalne podejście i dbałość o szczegóły.",
+      "specialties": ["Stylizacja paznokci", "Manicure", "Zdobienia"],
+      "instagram": "manik_wejher",
+      "initial": "K",
+      "color": "from-teal-500 to-emerald-600"
+    }
+  ]
+}

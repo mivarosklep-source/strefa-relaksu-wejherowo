@@ -1,0 +1,88 @@
+backend:
+  name: git-gateway
+  branch: main
+
+locale: "pl"
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "ustawienia"
+    label: "Ustawienia strony"
+    files:
+      - name: "hero"
+        label: "Sekcja powitalna (Hero)"
+        file: "content/hero.json"
+        fields:
+          - { label: "Nagłówek", name: "heading", widget: "string" }
+          - { label: "Opis", name: "subheading", widget: "text" }
+          - { label: "Ocena (badge)", name: "badge", widget: "string", hint: "np. 5.0 · 35 opinii Google" }
+          - { label: "Tekst przycisku rezerwacji", name: "cta_primary_text", widget: "string" }
+          - { label: "Link rezerwacji", name: "cta_primary_link", widget: "string" }
+          - { label: "Tekst przycisku telefon", name: "cta_secondary_text", widget: "string" }
+          - { label: "Link telefon", name: "cta_secondary_link", widget: "string" }
+          - { label: "Zdjęcie w tle", name: "image", widget: "image" }
+
+      - name: "kontakt"
+        label: "Dane kontaktowe"
+        file: "content/contact.json"
+        fields:
+          - { label: "Numer telefonu (format +48...)", name: "phone", widget: "string" }
+          - { label: "Numer telefonu (wyświetlany)", name: "phone_display", widget: "string" }
+          - { label: "Email", name: "email", widget: "string", required: false }
+          - { label: "Ulica", name: "address_street", widget: "string" }
+          - { label: "Miasto i kod", name: "address_city", widget: "string" }
+          - { label: "Link do Google Maps (nawigacja)", name: "google_maps_link", widget: "string" }
+          - { label: "Link do Booksy", name: "booksy_link", widget: "string" }
+          - { label: "Link do Facebooka", name: "facebook_link", widget: "string" }
+          - { label: "Google Maps embed URL", name: "google_maps_embed", widget: "string" }
+          - label: "Godziny otwarcia"
+            name: "hours"
+            widget: "list"
+            fields:
+              - { label: "Dzień", name: "day", widget: "string" }
+              - { label: "Godziny", name: "time", widget: "string" }
+              - { label: "Otwarte?", name: "open", widget: "boolean" }
+
+  - name: "cennik"
+    label: "Cennik"
+    files:
+      - name: "pricing"
+        label: "Cennik usług"
+        file: "content/pricing.json"
+        fields:
+          - label: "Kategorie usług"
+            name: "categories"
+            widget: "list"
+            fields:
+              - { label: "Nazwa kategorii", name: "title", widget: "string" }
+              - { label: "Emoji", name: "emoji", widget: "string" }
+              - { label: "Kolor (klasy Tailwind)", name: "color", widget: "string", hint: "np. from-pink-500 to-rose-500" }
+              - label: "Usługi"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Nazwa usługi", name: "name", widget: "string" }
+                  - { label: "Cena", name: "price", widget: "string" }
+                  - { label: "Czas trwania", name: "duration", widget: "string", required: false }
+                  - { label: "Uwaga", name: "note", widget: "string", required: false }
+
+  - name: "zespol"
+    label: "Zespół"
+    files:
+      - name: "team"
+        label: "Członkinie zespołu"
+        file: "content/team.json"
+        fields:
+          - label: "Członkinie"
+            name: "members"
+            widget: "list"
+            fields:
+              - { label: "Imię i nazwisko", name: "name", widget: "string" }
+              - { label: "Stanowisko", name: "role", widget: "string" }
+              - { label: "Opis", name: "description", widget: "text" }
+              - { label: "Specjalizacje", name: "specialties", widget: "list", field: { label: "Specjalizacja", name: "specialty", widget: "string" } }
+              - { label: "Instagram (login)", name: "instagram", widget: "string", required: false }
+              - { label: "Inicjały (1-2 litery)", name: "initial", widget: "string" }
+              - { label: "Kolor (klasy Tailwind)", name: "color", widget: "string", hint: "np. from-pink-500 to-rose-600" }
